@@ -1,5 +1,5 @@
 #FROM azul/zulu-openjdk-alpine:17-jre-headless
-FROM azul/zulu-openjdk-alpine@sha256:2c13b82cc02e4e9573e94274abba8407010b74dcd11090dc48b3bb4af9aefc87
+FROM azul/zulu-openjdk-alpine@sha256:43c44dd23efcae0e8db698d5799fb346b4f0feab7461d3822e5d1c931a6bcde5
 
 RUN apk add --no-cache \
     # snappy codec
